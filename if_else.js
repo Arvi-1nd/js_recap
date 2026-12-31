@@ -22,3 +22,16 @@ switch (value){
         console.log("okay")
         break;
 }
+
+
+
+const digits = [ 1,2,3,4,5];
+const doubled = digits.map((num) => num * 2 )
+console.log(doubled)
+
+
+const nums = [2,4,9,6,10,13,18]
+
+const evenNum = nums.filter(num => num % 2 === 0 )
+
+console.log(evenNum)
