@@ -1,9 +1,3 @@
-function greet(name) {
-    console.log("Hello "+ name);
-}
-
-greet("Alice")
-
 
 const add = n => n * n;
 
@@ -18,3 +12,13 @@ function Person(name, age) {
 
 const user = new Person("neha", 22)
 console.log(user.name)
+
+
+const person = {
+    name: "Alice",
+    greet() {
+        console.log(`Hello, my name is ${this.name}`);
+    },
+};
+
+person.greet()
